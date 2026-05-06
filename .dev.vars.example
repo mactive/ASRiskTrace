@@ -1,0 +1,4 @@
+DATA_MODE=demo
+# DATA_MODE=live
+# POLYGON_API_KEY=your_polygon_key
+# INGEST_TOKEN=optional_manual_ingest_token

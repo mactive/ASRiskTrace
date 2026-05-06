@@ -1,0 +1,36 @@
+{
+  "name": "as-risk-trace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "dev:worker": "wrangler dev",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "deploy": "npm run build && wrangler deploy",
+    "db:migrate:local": "wrangler d1 migrations apply as-risk-trace --local",
+    "db:migrate:remote": "wrangler d1 migrations apply as-risk-trace --remote",
+    "typecheck": "tsc -b"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.7.0",
+    "d3": "^7.9.0",
+    "hono": "^4.10.6",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "latest",
+    "@types/d3": "^7.4.3",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.0.11",
+    "wrangler": "^4.14.4"
+  }
+}
